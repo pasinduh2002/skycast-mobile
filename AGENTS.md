@@ -1,5 +1,4 @@
 # SkyCast Mobile
-
 React Native (Expo) weather app.
 
 ## Commands
